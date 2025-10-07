@@ -1,24 +1,23 @@
 package com.example.APIuno.models;
 
+import jakarta.persistence.*;
+
 import java.time.LocalDate;
 
+@Entity
+@Table(name="users")
 public class Usuario {
-    //id entero
-    //nombre String
-    // fecha nacimiento localdate
-    //correo
-    //contraseña
-    //pais String ENUM
-    //region
-
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
+    @Column(length = 50, nullable = false)
     private String fullName;
     private LocalDate birthDate;
     private String email;
     private String password;
     private String country;
     private String region;
-
     public Usuario() {
     }
 
