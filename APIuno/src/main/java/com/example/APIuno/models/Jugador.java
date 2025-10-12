@@ -1,11 +1,20 @@
 package com.example.APIuno.models;
 
-public class Jugador {
+import jakarta.persistence.*;
 
+@Entity
+public class Jugador {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
+    @Column(nullable = false)
     private Integer playHour;
+    @Column(length = 50, nullable = false)
     private String clasification;
+    @Column(length = 200)
     private String description;
+    @Column(length = 200)
     private String photo;
 
     public Jugador() {

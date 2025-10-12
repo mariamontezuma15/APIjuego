@@ -13,10 +13,15 @@ public class Usuario {
 
     @Column(length = 50, nullable = false)
     private String fullName;
+    @Column(nullable = false)
     private LocalDate birthDate;
+    @Column(length = 200, nullable = false, unique = true)
     private String email;
+    @Column(length = 30, nullable = false)
     private String password;
+    @Column(length = 50, nullable = false)
     private String country;
+    @Column(length = 50, nullable = false)
     private String region;
     public Usuario() {
     }
