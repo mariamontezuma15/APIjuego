@@ -23,6 +23,12 @@ public class Usuario {
     private String country;
     @Column(length = 50, nullable = false)
     private String region;
+
+    //relacion 1 a 1, uso anotacion para relacion
+    //marco el lado no dominante
+    @OneToOne (mappedBy = "usuario")
+    private Jugador jugador;
+
     public Usuario() {
     }
 

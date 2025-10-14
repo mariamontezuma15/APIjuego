@@ -17,6 +17,12 @@ public class Jugador {
     @Column(length = 200)
     private String photo;
 
+    //relacion 1 a 1
+    //defino FK
+    @OneToOne
+    @JoinColumn(name = "fk_usuario", referencedColumnName = "id")
+     private Usuario usuario;
+
     public Jugador() {
     }
 
